@@ -1,6 +1,6 @@
 ## **Feel free to make any contribution!**
 
-![PBI](https://ibb.co/fdtK57sx)
+[![2m3Bbvp.md.png](https://iili.io/2m3Bbvp.md.png)](https://freeimage.host/i/2m3Bbvp)
 
 ## **How to Use**
 1. Download the "PBI Report Template.json" file.
@@ -17,4 +17,4 @@
 _Credits to: [Rafael Leite](https://www.linkedin.com/in/rafael-nc-leite/)_
 
 ## **Example**
-![Example](https://ibb.co/XZ5zHTjX)
+[![2m3BmyN.md.png](https://iili.io/2m3BmyN.md.png)](https://freeimage.host/i/2m3BmyN)
